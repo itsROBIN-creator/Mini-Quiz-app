@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Result</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Quiz Completed!</h1>
+
+        <h2>Your Score: {{ score }} / {{ total }}</h2>
+
+        {% if score == total %}
+            <p>Excellent! You got all answers correct.</p>
+
+        {% elif score >= total / 2 %}
+            <p>Good job! Keep practicing.</p>
+
+        {% else %}
+            <p>Keep learning and try again!</p>
+        {% endif %}
+
+        <a href="/" class="restart">Restart Quiz</a>
+
+    </div>
+
+</body>
+</html>
